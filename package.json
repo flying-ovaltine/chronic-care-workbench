@@ -1,6 +1,6 @@
 {
   "name": "dsh-chronic-care-team",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "description": "慢病健康管理专家团：面向患者本人的慢病照护面板（血压/血糖/尿酸/eGFR 档案带 A/B/C 可信度、用药时间轴、自包含趋势图、红线预警、妊娠闸门、四级就医建议），规则以技能形式随包分发。Patient-facing chronic care workbench: graded health profile, medication timeline, self-contained trend charts, red-flag alerts, pregnancy gate and four-level care-seeking advice.",
   "type": "module",
@@ -52,7 +52,8 @@
   "author": "杨杨",
   "license": "MIT",
   "engines": {
-    "node": "^22.19.0 || >=24.0.0"
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
